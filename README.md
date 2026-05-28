@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Cristiani 👋
 
-<!--
-**Cristianipatricia/Cristianipatricia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science student focused on Data Analytics, Business Intelligence, and data-driven problem solving.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* SQL
+* Power BI
+* Data Analysis
+* Data Visualization
+* Pandas
+* Excel
+* Business Intelligence
+* Git & GitHub
+
+## Featured Projects
+
+### Receivables Risk Analysis
+
+Financial risk analysis project focused on accounts receivable evaluation using Python and data analysis techniques.
+
+### AI Workforce Analytics
+
+AI and analytics solution focused on workforce reskilling, digital inclusion, workforce transition, and burnout prevention.
+
+## Interests
+
+* Data Analytics
+* Business Intelligence
+* Financial Analysis
+* Dashboard Development
+* Data Visualization
+
+## Contact
+
+GitHub: github.com/Cristianipatricia
